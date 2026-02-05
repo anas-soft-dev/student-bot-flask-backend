@@ -1,0 +1,6 @@
+[
+  {
+    "type": "sqlite",
+    "path": "d:\\GENAI\\student-bot-backend\\instance\\student_bot.db"
+  }
+]

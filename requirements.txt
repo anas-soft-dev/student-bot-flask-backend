@@ -1,0 +1,5 @@
+Flask
+Flask-SQLAlchemy
+langchain
+langchain-groq
+python-dotenv
